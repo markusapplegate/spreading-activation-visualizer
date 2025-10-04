@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Graph Theory</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>SEMANTIC GRAPH THEORY</h1>
+            <div class="subtitle">SPREADING ACTIVATION VISUALIZATION</div>
+        </div>
+        <div class="main-content">
+            <div class="visualization-area">
+                <canvas id="brainCanvas"></canvas>
+            </div>
+            <div class="info-panels">
+                <div class="action-panel">
+                    <div class="action-title">ACTION</div>
+                    <div class="action-buttons"></div>
+                </div>
+                <div class="info-overlay">
+                    <div class="region-info">
+                        <span class="info-label">REGION:</span>
+                        <span class="info-value" id="selectedRegion">--</span>
+                        <div class="description" id="regionDescription"></div>
+                    </div>
+                    <div class="activity-info">
+                        <span class="info-label">NEURAL ACTIVITY:</span>
+                        <span class="info-value" id="activityLevel">0%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
